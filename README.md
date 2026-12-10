@@ -16,7 +16,7 @@ Just for educating and doing random things.
 
 ## Should I download it?
 
-Yes if it is for testing, and no because it takes 120 MB of space.
+Yes if it is for testing, and no because it takes 120 MB of space, and it will use about 1 - 2 gb of ram.
 
 ## Does it record clips?
 
