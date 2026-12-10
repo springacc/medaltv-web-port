@@ -25,3 +25,5 @@ No. Because it is just the website in an AppImage, it will not record gameplay o
 ## Can I just use my browser instead?
 
 Yes.
+
+<img width="1040" height="787" alt="Screenshot_20261210_162226" src="https://github.com/user-attachments/assets/080ee12b-f85b-45bb-b925-b727461a8562" />
