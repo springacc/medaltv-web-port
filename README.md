@@ -1,0 +1,27 @@
+# medaltv-web-port
+
+An unofficial web app wrapper of Medal TV for Linux packaged as an AppImage.
+
+## How does it work?
+
+It is just a web port onto an AppImage. It loads the Medal TV website inside an app window and cannot record gameplay, capture clips, or do any native game recording on Linux.
+
+## Is it useful?
+
+No.
+
+## Whats the point?
+
+Just for educating and doing random things.
+
+## Should I download it?
+
+Yes if it is for testing, and no because it takes 120 MB of space.
+
+## Does it record clips?
+
+No. Because it is just the website in an AppImage, it will not record gameplay or do any clip capturing.
+
+## Can I just use my browser instead?
+
+Yes.

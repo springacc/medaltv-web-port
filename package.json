@@ -1,0 +1,52 @@
+{
+  "name": "medal-desktop",
+  "productName": "Medal",
+  "version": "1.0.0",
+  "description": "Unofficial Medal.tv desktop client for Linux",
+  "main": "src/main.js",
+  "author": "spring",
+  "license": "MIT",
+  "desktopName": "medal.desktop",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --linux dir",
+    "dist": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "tv.medal.desktop",
+    "productName": "Medal",
+    "artifactName": "Medal-${version}-${arch}.${ext}",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "AudioVideo",
+      "executableName": "medal",
+      "syncDesktopName": true,
+      "executableArgs": [],
+      "icon": "build/icon.png",
+      "synopsis": "Unofficial Medal.tv desktop client",
+      "desktop": {
+        "entry": {
+          "Name": "Medal",
+          "Comment": "Unofficial Medal.tv desktop client",
+          "Categories": "AudioVideo;Video;Network;",
+          "Keywords": "medal;clips;gaming;video;"
+        }
+      }
+    }
+  }
+}
